@@ -2,7 +2,7 @@ Repository for the datapacks I've written.
 
 ## warp_gates
 
-Allows for teleporting between warp gate structures. A warp gate is built with a lever, a lodestone block, two deepslate tile stairs, and four deepslate tile blocks in the following structure.
+Allows for teleporting between warp gate structures. A warp gate is built with a lever, a lodestone block, two deepslate tile stairs, and four deepslate tile blocks in the following structure. The direction that the structure is built in does not matter.
 
 ![Warp Gate structure](https://i.imgur.com/rOyYGSA.png)
 
