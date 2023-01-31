@@ -13,3 +13,5 @@ Saving coordinates and teleporting can only be done once each every five seconds
 Makes carpets and glass panes dyeable.
 Makes wool consistent with other dyeable items in that one dye can be used to dye eight wool at a time.
 Makes wool, carpets, terracotta, glass, and glass panes consistent with wool in Bedrock edition in that any color of the item can be redyed rather than requiring white for wool or uncolored for the others.
+
+![Redyeable examples](https://i.imgur.com/xJKgjCz.png)
